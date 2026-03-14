@@ -1,9 +1,8 @@
-#include <tuple>
+#include <array>
 #include <string>
 using namespace std;
 
-tuple<string, string, string, string, string, string, string> getArt() {
-    return {
+string art[7] = {
         R"(
              +--+
              |  |
@@ -67,5 +66,8 @@ tuple<string, string, string, string, string, string, string> getArt() {
                 |
             =====
         )",
-    };
+};
+
+string getArt(int index) {
+    return art[index];
 }

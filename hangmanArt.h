@@ -4,6 +4,6 @@
 #include <tuple>
 #include <string>
 
-std::tuple<std::string,std::string,std::string,std::string,std::string,std::string,std::string> getArt();
+std::string getArt(int index);
 
 #endif
